@@ -2,7 +2,7 @@ import java.io.FileNotFoundException;
 import java.io.File;
 import java.util.Scanner;
 public class Main {
-    public static void main(String[] args) throws FileNotFoundException {
+    public static void main(String[] args){
             DogWalkCompany c = new DogWalkCompany();
             System.out.println(c);
             int hour = c.addDogs();
